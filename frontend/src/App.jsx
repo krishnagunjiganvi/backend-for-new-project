@@ -5,7 +5,7 @@ import SignUp from './pages/SignUp';
 import Home from './pages/Home';
 import './App.css';
 
-const apiBase = 'http://localhost:5000';
+const apiBase = import.meta.env.VITE_BASE || 'http://localhost:5000';
 
 const fetchNotes = async () => {
   const response = await fetch(`${apiBase}/allnotebooks`);

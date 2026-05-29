@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../styles/Home.css';
 
-const apiBase = 'http://localhost:5000';
+const apiBase = import.meta.env.VITE_BASE || 'http://localhost:5000';
 
 export default function Home({ user, onLogout }) {
   const [notes, setNotes] = useState([]);

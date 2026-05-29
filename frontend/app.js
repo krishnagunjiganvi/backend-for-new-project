@@ -1,4 +1,4 @@
-const apiBase = 'http://localhost:5000';
+const apiBase = import.meta.env.VITE_BASE || 'http://localhost:5000';
 const noteForm = document.getElementById('note-form');
 const headingInput = document.getElementById('heading');
 const contentInput = document.getElementById('content');

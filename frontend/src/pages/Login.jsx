@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import '../styles/Auth.css';
 
-const apiBase = 'http://localhost:5000';
+const apiBase = import.meta.env.VITE_BASE || 'http://localhost:5000';
 
 export default function Login({ onLoginSuccess }) {
   const [formData, setFormData] = useState({ email: '', password: '' });
